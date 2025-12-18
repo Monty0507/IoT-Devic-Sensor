@@ -1,0 +1,2258 @@
+[
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 24.49,
+    "humidity": 54.72,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:21.207Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.09,
+    "humidity": 56.33,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:21.207Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 26.58,
+    "humidity": 41.01,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:21.207Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.24,
+    "humidity": 50.44,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:26.879Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.68,
+    "humidity": 46.43,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:26.879Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.94,
+    "humidity": 47.14,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:26.879Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.4,
+    "humidity": 50.4,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:31.222Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.67,
+    "humidity": 45.89,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:31.222Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.99,
+    "humidity": 57.01,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:31.222Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 31.71,
+    "humidity": 45.39,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:36.205Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.22,
+    "humidity": 54.98,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:36.205Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.71,
+    "humidity": 46.68,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:36.205Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.86,
+    "humidity": 57.56,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:41.209Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 21.07,
+    "humidity": 53.19,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:41.209Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.77,
+    "humidity": 56.54,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:41.209Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 31.4,
+    "humidity": 40.57,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:46.217Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 24.56,
+    "humidity": 44.13,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:46.217Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 20.32,
+    "humidity": 57.57,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:46.217Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 22.6,
+    "humidity": 55.42,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:51.214Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 34.19,
+    "humidity": 55.67,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:51.214Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 27.97,
+    "humidity": 44.35,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:51.214Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 22.91,
+    "humidity": 56.82,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:56.206Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.98,
+    "humidity": 46.12,
+    "alert": false,
+    "timestamp": "2025-12-17T17:45:56.206Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 30.78,
+    "humidity": 57.87,
+    "alert": true,
+    "timestamp": "2025-12-17T17:45:56.206Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 20.65,
+    "humidity": 55.05,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:01.220Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 34.34,
+    "humidity": 40.34,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:01.220Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 33.3,
+    "humidity": 49.46,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:01.220Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.34,
+    "humidity": 40.25,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:15.796Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.05,
+    "humidity": 40,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:15.796Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.97,
+    "humidity": 42.45,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:15.796Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.89,
+    "humidity": 46.98,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:16.564Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 20.56,
+    "humidity": 56.46,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:16.564Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.78,
+    "humidity": 52.19,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:16.564Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 30.58,
+    "humidity": 58.27,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:21.216Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 25.63,
+    "humidity": 44.41,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:21.216Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.81,
+    "humidity": 56.71,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:21.216Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.52,
+    "humidity": 50.78,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:26.214Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.84,
+    "humidity": 47.44,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:26.214Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 30.75,
+    "humidity": 41.62,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:26.214Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 23.83,
+    "humidity": 50.08,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:31.218Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.57,
+    "humidity": 46.77,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:31.218Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.55,
+    "humidity": 53.17,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:31.218Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.79,
+    "humidity": 48.83,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:36.211Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.75,
+    "humidity": 45.83,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:36.211Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 29.23,
+    "humidity": 54.68,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:36.211Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.23,
+    "humidity": 41.35,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:41.207Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.75,
+    "humidity": 43.48,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:41.207Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.8,
+    "humidity": 45.38,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:41.207Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 30.65,
+    "humidity": 54.36,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:46.214Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 26.95,
+    "humidity": 43.65,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:46.214Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 29.91,
+    "humidity": 49.78,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:46.214Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.35,
+    "humidity": 50.62,
+    "alert": false,
+    "timestamp": "2025-12-17T17:46:51.221Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.25,
+    "humidity": 56.68,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:51.221Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.13,
+    "humidity": 44.55,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:51.221Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.5,
+    "humidity": 50.99,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:56.206Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.21,
+    "humidity": 46.35,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:56.206Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.93,
+    "humidity": 59.91,
+    "alert": true,
+    "timestamp": "2025-12-17T17:46:56.206Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.41,
+    "humidity": 50.22,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:04.253Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 24.21,
+    "humidity": 57.59,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:04.253Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.88,
+    "humidity": 46.25,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:04.253Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 34.63,
+    "humidity": 48.16,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:06.519Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 26.65,
+    "humidity": 53.87,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:06.519Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.93,
+    "humidity": 40.32,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:06.519Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.94,
+    "humidity": 55.53,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:11.214Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 31.6,
+    "humidity": 51.31,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:11.214Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.27,
+    "humidity": 51.27,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:11.214Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 32.36,
+    "humidity": 53.98,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:16.220Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.27,
+    "humidity": 51.52,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:16.220Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 25.25,
+    "humidity": 49.94,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:16.220Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.56,
+    "humidity": 46.83,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:21.218Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 20.62,
+    "humidity": 54.45,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:21.218Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.89,
+    "humidity": 56.81,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:21.218Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.56,
+    "humidity": 45.89,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:26.206Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.84,
+    "humidity": 44.45,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:26.206Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.59,
+    "humidity": 43.08,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:26.206Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.55,
+    "humidity": 54.22,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:46.154Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.76,
+    "humidity": 44.47,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:46.154Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 22.83,
+    "humidity": 48.26,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:46.154Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 23.63,
+    "humidity": 52.87,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:51.217Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.32,
+    "humidity": 46.87,
+    "alert": true,
+    "timestamp": "2025-12-17T17:47:51.217Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.2,
+    "humidity": 56.37,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:51.217Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 24.97,
+    "humidity": 52.22,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:56.208Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.98,
+    "humidity": 46.72,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:56.208Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.36,
+    "humidity": 58.69,
+    "alert": false,
+    "timestamp": "2025-12-17T17:47:56.208Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 32.86,
+    "humidity": 44.05,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:01.206Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.74,
+    "humidity": 57.17,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:01.206Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 29.75,
+    "humidity": 52.15,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:01.206Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.21,
+    "humidity": 41.7,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:26.340Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.17,
+    "humidity": 49.92,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:26.340Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.12,
+    "humidity": 56.66,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:26.340Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.65,
+    "humidity": 51,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:31.208Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 26.39,
+    "humidity": 50.91,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:31.208Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.41,
+    "humidity": 45.02,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:31.208Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 22.75,
+    "humidity": 50.02,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:36.206Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.7,
+    "humidity": 46.24,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:36.206Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.96,
+    "humidity": 53.82,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:36.206Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 23,
+    "humidity": 40.47,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:41.216Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 25.41,
+    "humidity": 58.45,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:41.216Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 25.09,
+    "humidity": 53.87,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:41.216Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 23.99,
+    "humidity": 41.46,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:42.487Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 31.97,
+    "humidity": 55.51,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:42.487Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.6,
+    "humidity": 43.88,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:42.487Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.8,
+    "humidity": 41.46,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:47.501Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.84,
+    "humidity": 40.2,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:47.501Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.64,
+    "humidity": 58.9,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:47.501Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.32,
+    "humidity": 49.71,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:52.496Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.28,
+    "humidity": 50.49,
+    "alert": true,
+    "timestamp": "2025-12-17T17:48:52.496Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 27.15,
+    "humidity": 41.95,
+    "alert": false,
+    "timestamp": "2025-12-17T17:48:52.496Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.05,
+    "humidity": 60,
+    "alert": true,
+    "timestamp": "2025-12-18T01:17:25.260Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.24,
+    "humidity": 48.76,
+    "alert": true,
+    "timestamp": "2025-12-18T01:17:25.260Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 30.65,
+    "humidity": 48.96,
+    "alert": true,
+    "timestamp": "2025-12-18T01:17:25.260Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 24.86,
+    "humidity": 59.09,
+    "alert": false,
+    "timestamp": "2025-12-18T01:17:30.274Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.61,
+    "humidity": 47.43,
+    "alert": true,
+    "timestamp": "2025-12-18T01:17:30.274Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.93,
+    "humidity": 57.7,
+    "alert": false,
+    "timestamp": "2025-12-18T01:17:30.274Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 22.55,
+    "humidity": 45.97,
+    "alert": false,
+    "timestamp": "2025-12-18T01:17:35.587Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.09,
+    "humidity": 51.42,
+    "alert": true,
+    "timestamp": "2025-12-18T01:17:35.587Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 26.46,
+    "humidity": 45.09,
+    "alert": false,
+    "timestamp": "2025-12-18T01:17:35.587Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 23.01,
+    "humidity": 48.49,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:30.422Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.34,
+    "humidity": 49.53,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:30.422Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.32,
+    "humidity": 49.55,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:30.422Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 34.61,
+    "humidity": 58.51,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:35.436Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.27,
+    "humidity": 52.64,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:35.436Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 20.13,
+    "humidity": 44.78,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:35.436Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.79,
+    "humidity": 50.79,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:40.432Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.68,
+    "humidity": 60,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:40.432Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 22.26,
+    "humidity": 53.2,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:40.432Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 34.65,
+    "humidity": 59.1,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:45.437Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 21.11,
+    "humidity": 50.34,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:45.437Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 20.98,
+    "humidity": 56.83,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:45.437Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 20.39,
+    "humidity": 58.91,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:50.435Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.01,
+    "humidity": 57.05,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:50.435Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.48,
+    "humidity": 46.54,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:50.435Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.21,
+    "humidity": 41.19,
+    "alert": false,
+    "timestamp": "2025-12-18T01:23:55.427Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.09,
+    "humidity": 45.17,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:55.428Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.17,
+    "humidity": 59.73,
+    "alert": true,
+    "timestamp": "2025-12-18T01:23:55.428Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.64,
+    "humidity": 59.15,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:00.426Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 34.76,
+    "humidity": 53.86,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:00.426Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.17,
+    "humidity": 46.17,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:00.426Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 20.77,
+    "humidity": 51.8,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:05.581Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.46,
+    "humidity": 58.14,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:05.581Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.09,
+    "humidity": 47.62,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:05.581Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.14,
+    "humidity": 57.99,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:10.591Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.39,
+    "humidity": 50.46,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:10.591Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.69,
+    "humidity": 57.39,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:10.591Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 34.72,
+    "humidity": 41.73,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:15.581Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.13,
+    "humidity": 48.12,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:15.581Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.3,
+    "humidity": 41.16,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:15.581Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.11,
+    "humidity": 40.08,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:20.589Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.07,
+    "humidity": 56.67,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:20.589Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.23,
+    "humidity": 49.22,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:20.589Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.14,
+    "humidity": 50.02,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:25.586Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.21,
+    "humidity": 40.13,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:25.586Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.52,
+    "humidity": 49.93,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:25.586Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.08,
+    "humidity": 58.34,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:30.431Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.27,
+    "humidity": 43.93,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:30.431Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.25,
+    "humidity": 59.74,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:30.431Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 32.74,
+    "humidity": 54.09,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:35.431Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.33,
+    "humidity": 44.94,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:35.431Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.37,
+    "humidity": 52.7,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:35.431Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.43,
+    "humidity": 59.98,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:40.585Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.43,
+    "humidity": 46.28,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:40.585Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.13,
+    "humidity": 59.95,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:40.585Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.84,
+    "humidity": 54.51,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:45.576Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.15,
+    "humidity": 44.99,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:45.576Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.37,
+    "humidity": 53.22,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:45.576Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.93,
+    "humidity": 56.66,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:50.579Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.19,
+    "humidity": 49.17,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:50.579Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 30.75,
+    "humidity": 45.94,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:50.579Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.42,
+    "humidity": 56.76,
+    "alert": true,
+    "timestamp": "2025-12-18T01:24:55.585Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.17,
+    "humidity": 48.92,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:55.585Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.69,
+    "humidity": 45.61,
+    "alert": false,
+    "timestamp": "2025-12-18T01:24:55.585Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 32.18,
+    "humidity": 57.64,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:00.576Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.69,
+    "humidity": 47.34,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:00.576Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.14,
+    "humidity": 58.41,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:00.576Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 32.4,
+    "humidity": 55.04,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:05.577Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.09,
+    "humidity": 59.14,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:05.577Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 22.44,
+    "humidity": 44.14,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:05.577Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.92,
+    "humidity": 41.09,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:10.589Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 22.27,
+    "humidity": 57.59,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:10.589Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.68,
+    "humidity": 44.15,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:10.589Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.22,
+    "humidity": 53.17,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:15.584Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.8,
+    "humidity": 54.15,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:15.584Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.55,
+    "humidity": 49.78,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:15.584Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 30.16,
+    "humidity": 54.8,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:20.588Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.91,
+    "humidity": 51.52,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:20.588Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 29.03,
+    "humidity": 43.29,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:20.588Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 34.45,
+    "humidity": 44.09,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:25.590Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.41,
+    "humidity": 59.28,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:25.590Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.9,
+    "humidity": 46.51,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:25.590Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.39,
+    "humidity": 57.22,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:30.584Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.2,
+    "humidity": 41.24,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:30.584Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 22.32,
+    "humidity": 48.88,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:30.584Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 24.74,
+    "humidity": 42.07,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:35.584Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 24.76,
+    "humidity": 52.23,
+    "alert": false,
+    "timestamp": "2025-12-18T01:25:35.584Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 29.37,
+    "humidity": 43.28,
+    "alert": true,
+    "timestamp": "2025-12-18T01:25:35.584Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.5,
+    "humidity": 49.74,
+    "alert": true,
+    "timestamp": "2025-12-18T01:26:36.584Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 20.67,
+    "humidity": 52.55,
+    "alert": false,
+    "timestamp": "2025-12-18T01:26:36.584Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.39,
+    "humidity": 41.47,
+    "alert": true,
+    "timestamp": "2025-12-18T01:26:36.584Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 24.31,
+    "humidity": 58.92,
+    "alert": false,
+    "timestamp": "2025-12-18T01:27:37.578Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.97,
+    "humidity": 49.48,
+    "alert": true,
+    "timestamp": "2025-12-18T01:27:37.578Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.24,
+    "humidity": 49.03,
+    "alert": true,
+    "timestamp": "2025-12-18T01:27:37.578Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 20.48,
+    "humidity": 42.01,
+    "alert": false,
+    "timestamp": "2025-12-18T01:28:38.587Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 21.28,
+    "humidity": 55.97,
+    "alert": false,
+    "timestamp": "2025-12-18T01:28:38.587Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.1,
+    "humidity": 51.1,
+    "alert": false,
+    "timestamp": "2025-12-18T01:28:38.587Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.34,
+    "humidity": 47.02,
+    "alert": false,
+    "timestamp": "2025-12-18T01:29:39.583Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.75,
+    "humidity": 59.21,
+    "alert": true,
+    "timestamp": "2025-12-18T01:29:39.583Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.88,
+    "humidity": 53.46,
+    "alert": false,
+    "timestamp": "2025-12-18T01:29:39.583Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.79,
+    "humidity": 49.25,
+    "alert": false,
+    "timestamp": "2025-12-18T01:30:39.603Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 24.49,
+    "humidity": 54.03,
+    "alert": false,
+    "timestamp": "2025-12-18T01:30:39.603Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.31,
+    "humidity": 54.79,
+    "alert": true,
+    "timestamp": "2025-12-18T01:30:39.603Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.81,
+    "humidity": 40.83,
+    "alert": false,
+    "timestamp": "2025-12-18T01:31:39.588Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.39,
+    "humidity": 58.7,
+    "alert": true,
+    "timestamp": "2025-12-18T01:31:39.588Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 33.93,
+    "humidity": 53.28,
+    "alert": true,
+    "timestamp": "2025-12-18T01:31:39.588Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.5,
+    "humidity": 56.77,
+    "alert": true,
+    "timestamp": "2025-12-18T01:32:39.585Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 25.07,
+    "humidity": 59.52,
+    "alert": false,
+    "timestamp": "2025-12-18T01:32:39.585Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 28.48,
+    "humidity": 52.11,
+    "alert": true,
+    "timestamp": "2025-12-18T01:32:39.585Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.83,
+    "humidity": 56.48,
+    "alert": false,
+    "timestamp": "2025-12-18T01:33:39.581Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.12,
+    "humidity": 55.41,
+    "alert": true,
+    "timestamp": "2025-12-18T01:33:39.581Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 24.42,
+    "humidity": 53.54,
+    "alert": false,
+    "timestamp": "2025-12-18T01:33:39.581Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 34.27,
+    "humidity": 43.83,
+    "alert": true,
+    "timestamp": "2025-12-18T01:34:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.37,
+    "humidity": 52.16,
+    "alert": true,
+    "timestamp": "2025-12-18T01:34:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.99,
+    "humidity": 55.23,
+    "alert": true,
+    "timestamp": "2025-12-18T01:34:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 21.58,
+    "humidity": 54.55,
+    "alert": false,
+    "timestamp": "2025-12-18T01:35:39.588Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 21.93,
+    "humidity": 57.16,
+    "alert": false,
+    "timestamp": "2025-12-18T01:35:39.588Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 23.35,
+    "humidity": 57.35,
+    "alert": false,
+    "timestamp": "2025-12-18T01:35:39.588Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 32.31,
+    "humidity": 53.25,
+    "alert": true,
+    "timestamp": "2025-12-18T01:36:39.587Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.13,
+    "humidity": 56.03,
+    "alert": true,
+    "timestamp": "2025-12-18T01:36:39.587Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 25.2,
+    "humidity": 54.87,
+    "alert": false,
+    "timestamp": "2025-12-18T01:36:39.587Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.15,
+    "humidity": 59.77,
+    "alert": true,
+    "timestamp": "2025-12-18T01:37:39.591Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 24.19,
+    "humidity": 57.75,
+    "alert": false,
+    "timestamp": "2025-12-18T01:37:39.591Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.36,
+    "humidity": 51.67,
+    "alert": true,
+    "timestamp": "2025-12-18T01:37:39.591Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.05,
+    "humidity": 56.63,
+    "alert": false,
+    "timestamp": "2025-12-18T01:38:39.591Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.4,
+    "humidity": 46,
+    "alert": false,
+    "timestamp": "2025-12-18T01:38:39.591Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.58,
+    "humidity": 48.48,
+    "alert": false,
+    "timestamp": "2025-12-18T01:38:39.591Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.66,
+    "humidity": 47,
+    "alert": false,
+    "timestamp": "2025-12-18T01:39:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.05,
+    "humidity": 49.09,
+    "alert": true,
+    "timestamp": "2025-12-18T01:39:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 34.67,
+    "humidity": 43.22,
+    "alert": true,
+    "timestamp": "2025-12-18T01:39:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.97,
+    "humidity": 46.73,
+    "alert": true,
+    "timestamp": "2025-12-18T01:40:39.589Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 32.99,
+    "humidity": 50.96,
+    "alert": true,
+    "timestamp": "2025-12-18T01:40:39.589Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 22.2,
+    "humidity": 46.14,
+    "alert": false,
+    "timestamp": "2025-12-18T01:40:39.589Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.43,
+    "humidity": 40.89,
+    "alert": false,
+    "timestamp": "2025-12-18T01:41:39.580Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.91,
+    "humidity": 54.17,
+    "alert": true,
+    "timestamp": "2025-12-18T01:41:39.580Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 25.41,
+    "humidity": 42.03,
+    "alert": false,
+    "timestamp": "2025-12-18T01:41:39.580Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.62,
+    "humidity": 56.05,
+    "alert": true,
+    "timestamp": "2025-12-18T01:42:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.75,
+    "humidity": 43.07,
+    "alert": false,
+    "timestamp": "2025-12-18T01:42:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.91,
+    "humidity": 52.15,
+    "alert": true,
+    "timestamp": "2025-12-18T01:42:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 22.91,
+    "humidity": 50.77,
+    "alert": false,
+    "timestamp": "2025-12-18T01:43:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.89,
+    "humidity": 46.42,
+    "alert": true,
+    "timestamp": "2025-12-18T01:43:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.64,
+    "humidity": 57.22,
+    "alert": false,
+    "timestamp": "2025-12-18T01:43:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 28.91,
+    "humidity": 54.73,
+    "alert": true,
+    "timestamp": "2025-12-18T01:44:39.590Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.42,
+    "humidity": 50.01,
+    "alert": true,
+    "timestamp": "2025-12-18T01:44:39.590Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.48,
+    "humidity": 43.55,
+    "alert": true,
+    "timestamp": "2025-12-18T01:44:39.590Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 33.44,
+    "humidity": 48.65,
+    "alert": true,
+    "timestamp": "2025-12-18T01:45:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 26.44,
+    "humidity": 42.39,
+    "alert": false,
+    "timestamp": "2025-12-18T01:45:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 21.84,
+    "humidity": 43.45,
+    "alert": false,
+    "timestamp": "2025-12-18T01:45:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.53,
+    "humidity": 50.81,
+    "alert": false,
+    "timestamp": "2025-12-18T01:46:39.582Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.48,
+    "humidity": 41.87,
+    "alert": true,
+    "timestamp": "2025-12-18T01:46:39.582Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 20.81,
+    "humidity": 48.44,
+    "alert": false,
+    "timestamp": "2025-12-18T01:46:39.582Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 25.21,
+    "humidity": 50.52,
+    "alert": false,
+    "timestamp": "2025-12-18T01:47:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 23.04,
+    "humidity": 49.75,
+    "alert": false,
+    "timestamp": "2025-12-18T01:47:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 22.76,
+    "humidity": 57.47,
+    "alert": false,
+    "timestamp": "2025-12-18T01:47:39.577Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 31,
+    "humidity": 50.91,
+    "alert": true,
+    "timestamp": "2025-12-18T01:48:39.585Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 29.26,
+    "humidity": 49.36,
+    "alert": true,
+    "timestamp": "2025-12-18T01:48:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.43,
+    "humidity": 53.32,
+    "alert": true,
+    "timestamp": "2025-12-18T01:48:39.586Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 29.29,
+    "humidity": 46.91,
+    "alert": true,
+    "timestamp": "2025-12-18T01:49:39.587Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 30.34,
+    "humidity": 46.12,
+    "alert": true,
+    "timestamp": "2025-12-18T01:49:39.587Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 20.61,
+    "humidity": 40.41,
+    "alert": false,
+    "timestamp": "2025-12-18T01:49:39.587Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 20.38,
+    "humidity": 55.48,
+    "alert": false,
+    "timestamp": "2025-12-18T01:50:39.576Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.68,
+    "humidity": 47.29,
+    "alert": true,
+    "timestamp": "2025-12-18T01:50:39.576Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 32.43,
+    "humidity": 52.68,
+    "alert": true,
+    "timestamp": "2025-12-18T01:50:39.576Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 24.93,
+    "humidity": 54.16,
+    "alert": false,
+    "timestamp": "2025-12-18T01:51:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 33.49,
+    "humidity": 47.96,
+    "alert": true,
+    "timestamp": "2025-12-18T01:51:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 33.85,
+    "humidity": 49.67,
+    "alert": true,
+    "timestamp": "2025-12-18T01:51:39.578Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 27.2,
+    "humidity": 52.6,
+    "alert": false,
+    "timestamp": "2025-12-18T01:52:39.593Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 28.95,
+    "humidity": 59.29,
+    "alert": true,
+    "timestamp": "2025-12-18T01:52:39.593Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 30.66,
+    "humidity": 45.85,
+    "alert": true,
+    "timestamp": "2025-12-18T01:52:39.593Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 23.29,
+    "humidity": 59,
+    "alert": false,
+    "timestamp": "2025-12-18T01:53:39.598Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 27.96,
+    "humidity": 48.03,
+    "alert": false,
+    "timestamp": "2025-12-18T01:53:39.598Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 31.19,
+    "humidity": 40.08,
+    "alert": true,
+    "timestamp": "2025-12-18T01:53:39.598Z"
+  },
+  {
+    "sensorId": "Sensor-1",
+    "location": "Room A",
+    "temperature": 26.99,
+    "humidity": 47.11,
+    "alert": false,
+    "timestamp": "2025-12-18T01:54:39.585Z"
+  },
+  {
+    "sensorId": "Sensor-2",
+    "location": "Room B",
+    "temperature": 20.54,
+    "humidity": 54.23,
+    "alert": false,
+    "timestamp": "2025-12-18T01:54:39.585Z"
+  },
+  {
+    "sensorId": "Sensor-3",
+    "location": "Room C",
+    "temperature": 33.88,
+    "humidity": 40.31,
+    "alert": true,
+    "timestamp": "2025-12-18T01:54:39.585Z"
+  }
+]
